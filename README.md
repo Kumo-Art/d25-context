@@ -17,3 +17,8 @@
 - A provider is a component that supplies a context value to everything inside it
 - IT takes `children`, typed `React.ReactNode`, the same as a layout
 - `createContext(...)` sets the default. The `value` prop sets what is actually read
+
+
+## usePathname
+-  `usePathname()` from `next/navigation` hands back the current path as a string
+- It re-runs the component when the path changes
